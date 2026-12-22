@@ -39,21 +39,18 @@ students:
     photo: team/junho-jeon.jpg
   - name: Inho Baek
     role: BS Student
-    note: Prospective MS
+    note: 2022–
     photo: team/inho-baek.jpg
-    education: "BS, Architectural Engineering, Chung-Ang University (2022–)"
     email: dlsgh2561@cau.ac.kr
   - name: Hyungi Cho
     role: BS Student
-    note: Prospective MS
+    note: 2024–
     photo: team/hyungi-cho.jpg
-    education: "BS, Architectural Engineering, Chung-Ang University (2024–)"
     email: hyungi082800@cau.ac.kr
   - name: Junan Chai
     role: BS Student
-    note: Prospective MS
+    note: 2022–
     photo: team/junan-chai.jpg
-    education: "BS, Architectural Engineering, Chung-Ang University (2022–)"
     email: junanchai@cau.ac.kr
 
 alumni: []
