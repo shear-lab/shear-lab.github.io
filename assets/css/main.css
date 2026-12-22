@@ -149,7 +149,8 @@ h1, h2 { font-family: var(--display); letter-spacing: -0.01em; }
 .person { display: flex; flex-direction: column; gap: 4px; }
 .person img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: var(--radius); margin-bottom: 12px; background: var(--tint); }
 .person h3 { font-size: 18px; font-weight: 600; }
-.person-role { font-size: 15px; font-weight: 500; }
+.person-role { font-size: 14px; font-weight: 500; letter-spacing: -0.01em; }
+@media (min-width: 1280px) { .team-top { gap: 52px; } .people { column-gap: 16px; } .person-role { white-space: nowrap; } }
 .person-role span { display: block; color: var(--muted); font-weight: 400; }
 .person a { padding: 6px 0; overflow-wrap: anywhere; }
 
