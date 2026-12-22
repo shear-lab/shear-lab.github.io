@@ -44,7 +44,7 @@ h1, h2 { font-family: var(--display); letter-spacing: -0.01em; }
 .btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); line-height: 1.7; }
-.lead { font-size: 19px; color: var(--muted); }
+.lead { font-size: 19px; color: var(--muted); text-wrap: pretty; }
 
 /* Home */
 .hero { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; align-items: center; padding-top: 88px; padding-bottom: 88px; }
@@ -97,7 +97,7 @@ h1, h2 { font-family: var(--display); letter-spacing: -0.01em; }
 /* Inner pages */
 .page-head { background: var(--tint); padding: 48px 0; }
 .page-head h1 { font-weight: 700; font-size: 44px; line-height: 1.1; }
-.page-head .lead { margin-top: 16px; max-width: 720px; }
+.page-head .lead { margin-top: 16px; max-width: 860px; text-wrap: balance; }
 .page-body { padding-top: 56px; padding-bottom: 96px; }
 .after { margin-top: 56px; }
 .section-plain { margin-top: 72px; }
