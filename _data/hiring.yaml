@@ -1,5 +1,5 @@
 # Open positions. Change "updated" whenever you edit this file.
-updated: October 15, 2026
+updated: December 22, 2026
 positions:
   - { level: "Undergraduate (BS)", status: "2 open", open: true }
   - { level: "Master's (MS)", status: "Filled", open: false }
