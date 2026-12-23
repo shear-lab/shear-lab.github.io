@@ -51,7 +51,7 @@ h1, h2 { font-family: var(--display); letter-spacing: -0.01em; }
 .hero-text { display: flex; flex-direction: column; gap: 24px; }
 .hero h1 { font-weight: 700; font-size: 56px; line-height: 1.08; letter-spacing: -0.02em; }
 .hero .lead { max-width: 540px; }
-.hero-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; }
+.hero-photo { width: 100%; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 16px; }
 .band { background: var(--tint); padding: 80px 0; }
 .section { padding-top: 88px; padding-bottom: 88px; }
 .section-tight { padding-top: 0; }
